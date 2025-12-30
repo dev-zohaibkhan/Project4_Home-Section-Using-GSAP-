@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    background-color: #111;
+    /* scroll-behavior: smooth; */
+    color: #fff;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 75px;
+}
+header .logo h3{
+    font-size: 25px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+span{
+    color: yellow;
+}
+header .nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+header .nav ul li a{
+    color: #fff;
+    font-size: 20px;
+}
+.home h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.home h1{
+    font-size: 70px;
+    text-align: center;
+}
